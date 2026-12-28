@@ -2,6 +2,8 @@
 
 A small React app that adds people to a table with their place, name and age.
 
+**Live demo:** https://xtabledata-peach.vercel.app
+
 ## Features
 
 - Add a person by clicking Add or pressing Enter. The form then clears itself, ready for the next person.
